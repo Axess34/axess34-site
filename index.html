@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axess34 Energy Hub</title>
+<meta name="description" content="Axess34 helps Australian homes and businesses find out which rebates, tax incentives and low-cost finance options can cut their power bill. Swap the bill, keep the asset.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Axess34: Swap the bill. Keep the asset.">
+<meta property="og:description" content="Find out which rebates, tax incentives and low-cost finance options could cut your power bill. BatteryPair for homes and small business, PowerPair for medium and large business.">
+<meta property="og:url" content="https://axess34.com/">
+<link rel="canonical" href="https://axess34.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain-talking, curious, a bit cheeky; an energy bill you finally understand
+   IDEA: the power bill itself, torn up and swapped for something you own
+   PICTURE: a bill tearing away, a sun charging a battery on the other side
+   COLOUR and TYPE: solar yellow field, ink black, one electric blue accent; Archivo 800/400
+   LAYOUT: yellow hero band, two big doors (BatteryPair / PowerPair), question cards, steps, footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f2f0ea);--soft:light-dark(#55524a,#b9b5aa);--sun:#ffd23f;--sunInk:#111;--blue:light-dark(#1f45ff,#7d93ff);--card:light-dark(#f6f4ee,#1c1c1c);--line:light-dark(#e4e0d4,#2c2c2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sun);color:var(--sunInk)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:clamp(24px,4vw,48px)}
+.logo{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.logo b{background:#111;color:var(--sun);padding:2px 7px;border-radius:6px;margin-left:2px}
+.top nav{display:flex;gap:8px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border:2px solid #111;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover{background:#111;color:var(--sun)}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.03em}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid #111}
+.btn.dark{background:#111;color:var(--sun)}
+.btn.dark:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.line:hover{background:#fff}
+.btn span{font-size:13px;font-weight:500;opacity:.85}
+.art{width:100%;height:auto;display:block}
+.charge{animation:fill 3.2s ease-in-out infinite alternate}
+.charge:nth-of-type(2){animation-delay:.4s}.charge:nth-of-type(3){animation-delay:.8s}.charge:nth-of-type(4){animation-delay:1.2s}
+@keyframes fill{0%,25%{opacity:.18}70%,100%{opacity:1}}
+@media(max-width:800px){.heroGrid{grid-template-columns:1fr}.art{max-width:520px;margin:0 auto}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="#" aria-label="Axess34 home">Axess<b>34</b></a>
+      <nav aria-label="Our energy sites">
+        <a href="https://batterypair.io" rel="noopener">BatteryPair</a>
+        <a href="https://powerpair.io" rel="noopener">PowerPair</a>
+      </nav>
+    </div>
+    <div class="heroGrid">
+      <div>
+        <h1>Swap the bill. Keep the asset.</h1>
+        <p class="lede">Every quarter you pay for power and own nothing at the end of it. What if some of that money went into solar and batteries that you own, with government discounts and tax breaks covering part of the cost?</p>
+        <div class="cta">
+          <a class="btn dark" href="#doors">Which one fits me? <span aria-hidden="true">↓</span></a>
+          <a class="btn line" href="#questions">What can I claim?</a>
+        </div>
+      </div>
+      <svg class="art" viewBox="0 0 520 420" role="img" aria-labelledby="artT">
+        <title id="artT">A power bill torn in half, with the sun charging a battery on the other side</title>
+        <defs>
+          <linearGradient id="pan" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2b4bff"/><stop offset="1" stop-color="#0f1f8a"/></linearGradient>
+          <linearGradient id="bat" x1="0" x2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#333"/></linearGradient>
+        </defs>
+        <!-- sun -->
+        <g transform="translate(410 78)">
+          <circle r="44" fill="#fff6c7"/><circle r="34" fill="#ffb800"/>
+          <g stroke="#111" stroke-width="5" stroke-linecap="round">
+            <line x1="0" y1="-62" x2="0" y2="-76"/><line x1="0" y1="62" x2="0" y2="76"/><line x1="-62" y1="0" x2="-76" y2="0"/><line x1="62" y1="0" x2="76" y2="0"/>
+            <line x1="44" y1="-44" x2="54" y2="-54"/><line x1="-44" y1="44" x2="-54" y2="54"/><line x1="-44" y1="-44" x2="-54" y2="-54"/><line x1="44" y1="44" x2="54" y2="54"/>
+          </g>
+        </g>
+        <!-- torn bill, left half -->
+        <g transform="rotate(-9 110 220)">
+          <path d="M40 90h120l-10 22 12 20-14 22 12 22-12 20 14 24-12 22 10 22-10 26H40z" fill="#000" opacity=".18" transform="translate(8 10)"/>
+          <path d="M40 90h120l-10 22 12 20-14 22 12 22-12 20 14 24-12 22 10 22-10 26H40z" fill="#fff" stroke="#111" stroke-width="3"/>
+          <rect x="58" y="108" width="60" height="10" rx="3" fill="#111"/>
+          <g fill="#c9c4b5"><rect x="58" y="134" width="80" height="7" rx="3"/><rect x="58" y="150" width="66" height="7" rx="3"/><rect x="58" y="166" width="74" height="7" rx="3"/><rect x="58" y="182" width="56" height="7" rx="3"/></g>
+          <text x="58" y="240" font-family="Archivo,sans-serif" font-weight="800" font-size="34" fill="#111">$1,4</text>
+          <text x="58" y="268" font-family="Archivo,sans-serif" font-size="13" fill="#55524a">Amount due</text>
+          <line x1="52" y1="226" x2="140" y2="212" stroke="#e8452c" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <!-- arrow -->
+        <path d="M196 238c30-28 62-30 92-10" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+        <path d="M282 214l14 16-20 6" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- solar panel -->
+        <g transform="translate(300 150) skewX(-14)">
+          <rect x="6" y="6" width="150" height="70" rx="6" fill="#000" opacity=".18"/>
+          <rect width="150" height="70" rx="6" fill="url(#pan)" stroke="#111" stroke-width="3"/>
+          <g stroke="#9fb0ff" stroke-width="1.5" opacity=".7"><line x1="37.5" y1="0" x2="37.5" y2="70"/><line x1="75" y1="0" x2="75" y2="70"/><line x1="112.5" y1="0" x2="112.5" y2="70"/><line x1="0" y1="35" x2="150" y2="35"/></g>
+          <path d="M8 6l36 0-26 28z" fill="#fff" opacity=".25"/>
+        </g>
+        <!-- battery -->
+        <g transform="translate(330 244)">
+          <rect x="8" y="10" width="120" height="150" rx="16" fill="#000" opacity=".18"/>
+          <rect x="44" y="-12" width="32" height="16" rx="4" fill="#111"/>
+          <rect width="120" height="150" rx="16" fill="url(#bat)" stroke="#111" stroke-width="3"/>
+          <rect x="14" y="14" width="10" height="122" rx="5" fill="#fff" opacity=".12"/>
+          <g fill="#ffd23f">
+            <rect class="charge" x="30" y="112" width="70" height="20" rx="5"/>
+            <rect class="charge" x="30" y="86" width="70" height="20" rx="5"/>
+            <rect class="charge" x="30" y="60" width="70" height="20" rx="5"/>
+            <rect class="charge" x="30" y="34" width="70" height="20" rx="5"/>
+          </g>
+          <text x="60" y="-24" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#111">Yours</text>
+        </g>
+        <!-- ground line -->
+        <line x1="20" y1="404" x2="500" y2="404" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+#doors h2,#questions h2,#how h2{font-size:clamp(32px,4vw,48px);margin-bottom:12px}
+.sub{color:var(--soft);font-size:17px;max-width:40em;margin:0 0 32px}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.door{display:flex;flex-direction:column;gap:14px;padding:clamp(22px,3vw,36px);border-radius:24px;text-decoration:none;border:2px solid var(--ink);transition:transform .2s}
+.door:hover{transform:translateY(-4px)}
+.door.home{background:var(--card)}
+.door.biz{background:#111;color:#f2f0ea;border-color:#111}
+:root[data-theme=dark] .door.biz{background:#f2f0ea;color:#111}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .door.biz{background:#f2f0ea;color:#111}}
+.tag{font-size:14px;font-weight:700;align-self:flex-start;padding:6px 12px;border-radius:999px;background:var(--sun);color:#111}
+.door h3{font-size:clamp(30px,3.4vw,42px)}
+.door .who{font-size:18px;font-weight:500;margin:0}
+.door ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.go{margin-top:auto;font-weight:800;font-size:18px;display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid currentColor}
+.go i{font-style:normal;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#111}
+@media(max-width:760px){.doors{grid-template-columns:1fr}}
+</style>
+<section class="band" id="doors">
+  <div class="wrap">
+    <h2>Two doors. Pick the one that sounds like you.</h2>
+    <p class="sub">Axess34 runs two specialist sites. Each one walks you through the rebates, tax breaks and finance options that fit your size of property, and puts you in touch with an accredited installer partner.</p>
+    <div class="doors">
+      <a class="door home" href="https://batterypair.io" rel="noopener">
+        <span class="tag">Homes and small business</span>
+        <h3>BatteryPair</h3>
+        <p class="who">For households, home offices, shops, cafés and small workshops.</p>
+        <ul>
+          <li>Does the federal battery discount apply to your home or small business?</li>
+          <li>What size battery actually suits your usage, and what does that do to your bill?</li>
+          <li>Could you pay it off from what you'd otherwise send to your power company?</li>
+        </ul>
+        <span class="go">Visit batterypair.io <i aria-hidden="true">→</i></span>
+      </a>
+      <a class="door biz" href="https://powerpair.io" rel="noopener">
+        <span class="tag">Medium and large business</span>
+        <h3>PowerPair</h3>
+        <p class="who">For factories, warehouses, farms, cold storage, hospitality and multi-site operators.</p>
+        <ul>
+          <li>How much of your daytime load could solar plus a 100–200 kWh battery cover?</li>
+          <li>What could you cut from peak demand charges and evening tariffs?</li>
+          <li>Which tax, finance and state options make the numbers work from year one?</li>
+        </ul>
+        <span class="go">Visit powerpair.io <i aria-hidden="true">→</i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+#questions{background:var(--card);border-block:1px solid var(--line)}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.q{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:0}
+.q summary{list-style:none;cursor:pointer;padding:20px 56px 20px 22px;font-weight:800;font-size:19px;line-height:1.25;position:relative;min-height:44px}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";position:absolute;right:20px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--sun);color:#111;display:grid;place-items:center;font-size:20px;transition:transform .2s}
+.q[open] summary::after{transform:rotate(45deg)}
+.q p{margin:0;padding:0 22px 20px;color:var(--soft)}
+.q p a{color:var(--blue);font-weight:700}
+.fine{font-size:13px;color:var(--soft);margin:24px 0 0;max-width:60em}
+@media(max-width:760px){.qs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="questions">
+  <div class="wrap">
+    <h2>Questions most people never think to ask</h2>
+    <p class="sub">Your power company is unlikely to raise these. Tap one to see the short answer, then visit the site that fits you to find out what applies to your situation.</p>
+    <div class="qs">
+      <details class="q"><summary>Is the government really paying part of my battery?</summary>
+        <p>The federal Cheaper Home Batteries Program cuts the upfront price of eligible small-scale batteries for homes, small businesses and community groups, and the discount gets smaller every six months. State programs can add to it. <a href="https://batterypair.io">See what BatteryPair can find for you →</a></p></details>
+      <details class="q"><summary>Can my business write it off at tax time?</summary>
+        <p>Eligible small businesses (under $10m turnover) can claim an instant write-off for each asset under $20,000, and that limit is now permanent. Larger systems can still be depreciated. Ask your accountant how this applies to you. <a href="https://powerpair.io">Run the business numbers on PowerPair →</a></p></details>
+      <details class="q"><summary>What does "swap the bill, keep the asset" mean?</summary>
+        <p>Instead of paying the full bill every quarter, part of that money pays for a system you own. With finance, the repayments may sit close to the savings, and once it's paid off the savings are yours.</p></details>
+      <details class="q"><summary>Do I need cash upfront?</summary>
+        <p>Not always. There are green loans, business equipment finance and some state interest-free schemes. Each site shows example repayments next to the expected savings so you can compare them side by side.</p></details>
+      <details class="q"><summary>I already have solar. Is a battery worth it?</summary>
+        <p>Feed-in tariffs have fallen a long way, so you may be selling power cheaply in the day and buying it back at a higher price at night. A battery keeps more of that power for your own use.</p></details>
+      <details class="q"><summary>Is my business too big for this?</summary>
+        <p>No. Commercial systems are a different size of project, with demand charges, three-phase supply and larger batteries to plan for. That's what PowerPair is for. <a href="https://powerpair.io">Start at powerpair.io →</a></p></details>
+    </div>
+    <p class="fine">General information only, not financial or tax advice. Rebates, incentives and eligibility change often and depend on your state, property and business. An accredited installer partner will confirm what applies to you before you commit to anything.</p>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:4px solid var(--ink);padding-top:16px}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sun);color:#111;font-size:19px;margin-bottom:12px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{margin:0;color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">No sales pitch at the start. You get the information first, then you decide.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Bring your bill</h3><p>Pick your site and tell us roughly what you spend and when you use your power.</p></div>
+      <div class="step"><b>2</b><h3>See what's on the table</h3><p>We show which rebates, tax breaks and finance options could apply, with savings estimates you can test yourself.</p></div>
+      <div class="step"><b>3</b><h3>Get a real quote</h3><p>If the numbers look good, an accredited installer partner prepares a proper design and quote. No obligation.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:#111;color:#f2f0ea}
+.footGrid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
+.foot .logo b{background:var(--sun);color:#111}
+.foot p{margin:8px 0 0;color:#b9b5aa;font-size:14px}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot nav a{color:var(--sun);font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+</style>
+<footer class="band foot">
+  <div class="wrap footGrid">
+    <div>
+      <a class="logo" href="#">Axess<b>34</b></a>
+      <p>Axess34 · ABN 33 173 654 534 · Australia</p>
+      <p>Clean energy lead generation and education for Australian homes and businesses.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://batterypair.io" rel="noopener">BatteryPair.io</a>
+      <a href="https://powerpair.io" rel="noopener">PowerPair.io</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
